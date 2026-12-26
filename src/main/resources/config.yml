@@ -1,0 +1,5 @@
+# Used when the skin box is left empty. Upload black-skin.png at mineskin.org, then paste its two long texture values here.
+skin-value: ""
+skin-signature: ""
+# true lets someone take the name of a player who is online right now
+allow-online-names: false
