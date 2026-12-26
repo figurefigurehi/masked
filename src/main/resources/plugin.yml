@@ -1,0 +1,12 @@
+name: Mask
+version: 1.0.0
+main: dev.mask.MaskPlugin
+api-version: '1.21.11'
+commands:
+  unmask:
+    description: Turn a renamed player back to normal
+    usage: /unmask <player>
+    permission: mask.unmask
+permissions:
+  mask.unmask:
+    default: op
